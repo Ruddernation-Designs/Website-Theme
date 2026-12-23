@@ -3417,3 +3417,46 @@ button, input[type="button"], input[type="submit"], input[type="reset"], .button
   .carousel.rn-grid .reel { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .85rem; }
   .carousel.rn-grid article:hover { transform: none; }
 }
+
+
+/* Project card details: category, consistent media and clear next actions. */
+.carousel.rn-grid article.rn-project-card { padding: 0 0 1.05rem; }
+.rn-card-topline { display: flex; align-items: center; justify-content: flex-start; padding: 1rem 1.15rem .1rem; }
+.rn-card-category {
+  display: inline-flex; align-items: center; min-height: 25px;
+  padding: .28rem .65rem; border: 1px solid var(--rn-border);
+  border-radius: 999px; background: var(--rn-surface-alt);
+  color: var(--rn-accent); font-size: .7rem; font-weight: 750;
+  line-height: 1.2; letter-spacing: .035em;
+}
+.carousel.rn-grid article.rn-project-card .image { margin-top: .8rem; }
+.carousel.rn-grid article.rn-project-card .image img {
+  width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+  background: var(--rn-surface-alt);
+}
+.carousel.rn-grid article.rn-project-card header { padding: 0 1.15rem; }
+.carousel.rn-grid article.rn-project-card h3 { min-height: 2.5rem; }
+.carousel.rn-grid article.rn-project-card > p {
+  min-height: 4.6rem; padding: 0 1.15rem .8rem;
+}
+.rn-card-actions {
+  display: flex; align-items: center; margin: auto 1.15rem 0;
+  padding-top: .8rem; border-top: 1px solid var(--rn-border);
+}
+.rn-card-actions a {
+  display: inline-flex; align-items: center; justify-content: space-between;
+  gap: 1rem; width: 100%; color: var(--rn-accent);
+  font-size: .9rem; font-weight: 750; text-decoration: none;
+}
+.rn-card-actions a span { transition: transform .18s ease; }
+.rn-card-actions a:hover span { transform: translate(3px,-3px); }
+.rn-card-actions a:focus-visible {
+  outline: 3px solid var(--rn-accent); outline-offset: 4px; border-radius: 4px;
+}
+@media (max-width: 600px) {
+  .carousel.rn-grid article.rn-project-card > p { min-height: 0; }
+  .carousel.rn-grid article.rn-project-card h3 { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rn-card-actions a span { transition: none; }
+}
