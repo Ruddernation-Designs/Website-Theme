@@ -3645,3 +3645,39 @@ button, input[type="button"], input[type="submit"], input[type="reset"], .button
  .rn-subpage .rn-content-panel { padding: 1.2rem; border-radius: 16px; }
  .rn-subpage .rn-content-panel input[type="submit"], .rn-subpage .rn-content-panel input[type="button"], .rn-subpage .rn-content-panel .button { width: 100%; }
 }
+
+
+/* Contact and newsletter */
+.rn-newsletter {
+  width: min(1120px, calc(100% - 2.5rem)); margin: 2rem auto 4rem; padding: clamp(1.5rem, 4vw, 3rem);
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+  border: 1px solid var(--rn-border); border-radius: 22px; background: var(--rn-surface);
+  box-shadow: var(--rn-shadow);
+}
+.rn-newsletter-copy { max-width: 650px; }
+.rn-newsletter h2 { margin: .2rem 0 .65rem; color: var(--rn-heading); font: 800 clamp(1.8rem, 3.5vw, 2.6rem)/1.1 system-ui, sans-serif; letter-spacing: -.05em; }
+.rn-newsletter p:not(.rn-eyebrow) { margin: 0; color: var(--rn-text); line-height: 1.7; }
+.rn-newsletter .rn-button { flex: 0 0 auto; }
+.rn-contact-form { display: grid; gap: 1rem; }
+.rn-contact-form label { display: block; margin-bottom: .35rem; color: var(--rn-heading); font-weight: 650; }
+.rn-contact-form input, .rn-contact-form textarea {
+  display: block; width: 100%; min-height: 48px; padding: .75rem .9rem;
+  border: 1px solid var(--rn-border); border-radius: 10px; background: var(--rn-bg); color: var(--rn-text);
+  font: inherit;
+}
+.rn-contact-form textarea { min-height: 170px; resize: vertical; }
+.rn-contact-form input:focus-visible, .rn-contact-form textarea:focus-visible {
+  outline: 3px solid var(--rn-accent); outline-offset: 2px;
+}
+.rn-contact-form button {
+  justify-self: start; min-height: 46px; padding: .7rem 1.35rem; border: 0; border-radius: 999px;
+  background: var(--rn-accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer;
+}
+.rn-form-note { padding: .9rem 1rem; border-left: 3px solid var(--rn-accent); border-radius: 0 9px 9px 0; background: var(--rn-surface-alt); color: var(--rn-muted); font-size: .92rem; line-height: 1.6; }
+.rn-subpage .rn-contact-form { margin: 1.25rem 0; padding: 0; border: 0; background: transparent; }
+.rn-subpage .rn-contact-form button { width: auto; }
+@media (max-width: 700px) {
+  .rn-newsletter { align-items: stretch; flex-direction: column; margin-bottom: 2.5rem; }
+  .rn-newsletter .rn-button { width: 100%; justify-content: center; }
+  .rn-contact-form button { width: 100%; }
+}
