@@ -1,61 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-                      http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <url>
-    <loc>https://www.website.com/</loc>
-	<changefreq>monthly</changefreq>
-  </url>
-	<url>
-    <loc>https://www.website.com/human.txt</loc>
-	<changefreq>monthly</changefreq>
-  </url>
-    <url>
-    <loc>https://www.website.com/index.php</loc>
-	<changefreq>monthly</changefreq>
-  </url>
-<url>
-  <loc>http://www.website.com/tac/index.php</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>http://www.website.com/tac/</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/humans.txt</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/cookie-policy</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/cookie-policy/index.php</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/privacy-policy/index.php</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/privacy-policy/</loc>
-  <changefreq>monthly</changefreq>
-</url>
-	<url>
-  <loc>https://www.website.com/security.txt/</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/api/</loc>
-  <changefreq>monthly</changefreq>
-</url>
-<url>
-  <loc>https://www.website.com/chat/</loc>
-  <changefreq>monthly</changefreq>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.ruddernation.com/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://www.ruddernation.com/contact/</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://www.ruddernation.com/newsletter/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/cookie-policy/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/privacy-policy/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/tac/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/api/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/chat/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/humans.txt</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/security.txt</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://www.ruddernation.com/robots.txt</loc><changefreq>monthly</changefreq></url>
 </urlset>
