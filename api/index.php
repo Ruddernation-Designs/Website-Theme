@@ -14,16 +14,17 @@
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	  <script src="assets/js/theme.js"></script>
 	</head>
-	<body class="homepage is-preload"  oncontextmenu="return false">
+	<body class="homepage is-preload rn-subpage"  oncontextmenu="return false">
 		<div id="page-wrapper">
+<a class="rn-skip-link" href="#main-content">Skip to content</a>
 
 <!-- Header -->
-				<div id="header">
+				<div id="header" class="rn-subpage-header">
 
 <!-- Inner -->
-						<div class="inner">
+						<div class="inner rn-subpage-inner">
 							<header>
-								<h1><a href="/" id="logo">Tinychat API</a></h1>
+								<h1><a href="/" id="logo">Ruddernation Designs</a></h1>
 								<hr />
 								<p>Search for your friends on Tinychat.</p>
 							</header>
@@ -34,7 +35,7 @@
 						</div>
 
 <!-- Nav -->
-						<nav id="nav">
+						<nav id="nav" aria-label="Main navigation">
 							<ul>
 								<li><a href="#">Main</a>
 										<ul>
@@ -63,9 +64,9 @@
 				</div>
 
 			<!-- Main -->
-				<div class="wrapper style2">
+				<main id="main-content" class="wrapper style2 rn-subpage-main">
 					<br>
-					<article id="canvas" class="container special">
+					<article id="canvas" class="container special rn-content-panel">
 						<header>
 <!-- Tinychat API Start -->
 <?php 
@@ -161,8 +162,16 @@ if (preg_match('/^[a-z0-9]/', $room))
 		
 ?>
 <!-- Tinychat API End -->
+</main>
 <!-- Footer -->
 				<div id="footer">
+<div class="rn-footer-intro">
+  <a class="rn-footer-brand" href="/" aria-label="Ruddernation Designs home">R<span>N</span>D<span>.</span></a>
+  <p>Independent web projects, useful tools and experiments — built with curiosity and shared openly.</p>
+  <nav class="rn-footer-nav" aria-label="Footer navigation">
+    <a href="/">Home</a><a href="/#software">Software projects</a><a href="/#canvas">Canvas experiments</a><a href="/repositories">Repositories</a>
+  </nav>
+</div>
 				<!-- Contact -->
 	<section class="contact">
 			<h3>I'm Social</h3>
@@ -203,5 +212,6 @@ if (preg_match('/^[a-z0-9]/', $room))
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/navigation.js"></script>
 	</body>
 </html>
