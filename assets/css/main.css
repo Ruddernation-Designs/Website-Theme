@@ -3605,3 +3605,43 @@ button, input[type="button"], input[type="submit"], input[type="reset"], .button
 @media (prefers-reduced-motion: reduce) {
   .rn-footer-nav a { transition: none; }
 }
+
+
+/* Shared supporting-page system — API, chat and policy pages */
+.rn-subpage #header.rn-subpage-header {
+  position: relative; display: flex; align-items: center; min-height: 270px; height: auto;
+  padding: 4.25rem max(7vw, 1.5rem) 3.5rem; overflow: hidden; isolation: isolate;
+  background: radial-gradient(ellipse at 82% 35%, rgba(116,103,232,.28), transparent 38%), linear-gradient(135deg, #10172b 0%, #171d37 58%, #262052 100%);
+  text-align: left;
+}
+.rn-subpage #header.rn-subpage-header:before, .rn-subpage #header.rn-subpage-header:after { display: none !important; }
+.rn-subpage .rn-subpage-inner { width: min(1120px, 100%); margin: 0 auto; padding: 0 !important; }
+.rn-subpage #header.rn-subpage-header h1 { margin: 0; color: #fff !important; font: 800 clamp(2.3rem, 5.5vw, 4.5rem)/1.02 system-ui, sans-serif; letter-spacing: -.065em; }
+.rn-subpage #header.rn-subpage-header h1 a { color: inherit !important; border: 0; text-decoration: none; }
+.rn-subpage #header.rn-subpage-header header p { max-width: 650px; margin: 1rem 0 0; color: rgba(255,255,255,.74) !important; font-size: 1.05rem; }
+.rn-subpage #header.rn-subpage-header hr { display: none; }
+.rn-subpage #header.rn-subpage-header .inner footer { margin-top: 1.35rem; }
+.rn-subpage #header.rn-subpage-header .inner footer .button { display: inline-flex; align-items: center; min-height: 42px; padding: .55rem 1rem; background: #7467e8; color: #fff !important; }
+.rn-subpage #nav { position: relative; }
+.rn-subpage .rn-subpage-main { min-height: 42vh; padding: clamp(2rem, 5vw, 4rem) 1.25rem; background: var(--rn-bg); }
+.rn-subpage .rn-content-panel { width: min(100%, 1000px); margin: 0 auto; padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--rn-border); border-radius: 22px; background: var(--rn-surface); color: var(--rn-text); box-shadow: var(--rn-shadow); text-align: left; }
+.rn-subpage .rn-content-panel > header { margin-bottom: 1.5rem; text-align: left; }
+.rn-subpage .rn-content-panel h2 { color: var(--rn-heading); font: 800 clamp(1.8rem, 3.5vw, 2.7rem)/1.1 system-ui, sans-serif; letter-spacing: -.05em; }
+.rn-subpage .rn-content-panel h3, .rn-subpage .rn-content-panel h4 { color: var(--rn-heading); }
+.rn-subpage .rn-content-panel p, .rn-subpage .rn-content-panel li { color: var(--rn-text); line-height: 1.75; }
+.rn-subpage .rn-content-panel p { margin-bottom: 1rem; }
+.rn-subpage .rn-content-panel a:not(.button) { color: var(--rn-accent); }
+.rn-subpage .rn-content-panel form { margin: 1.25rem 0; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--rn-border); border-radius: 15px; background: var(--rn-surface-alt); }
+.rn-subpage .rn-content-panel input[type="text"], .rn-subpage .rn-content-panel input[type="email"], .rn-subpage .rn-content-panel select, .rn-subpage .rn-content-panel textarea { width: 100%; max-width: 100%; min-height: 48px; padding: .7rem .9rem; border: 1px solid var(--rn-border); border-radius: 10px; background: var(--rn-bg); color: var(--rn-text); }
+.rn-subpage .rn-content-panel input[type="submit"], .rn-subpage .rn-content-panel input[type="button"], .rn-subpage .rn-content-panel .button { display: inline-flex; align-items: center; justify-content: center; width: auto; min-height: 46px; padding: .65rem 1.2rem; background: var(--rn-accent); color: #fff !important; border-radius: 999px; }
+.rn-subpage #banner { padding: 2.5rem 1.25rem; background: var(--rn-surface-alt); }
+.rn-subpage #banner h2 { color: var(--rn-heading); }
+.rn-subpage #footer { margin-top: 0; }
+.rn-subpage .rn-footer-intro { margin-top: 0; }
+@media (max-width: 736px) {
+ .rn-subpage #header.rn-subpage-header { min-height: 230px; padding: 5rem 1.25rem 2.5rem; }
+ .rn-subpage #header.rn-subpage-header h1 { font-size: clamp(2.2rem, 11vw, 3.5rem); }
+ .rn-subpage .rn-subpage-main { padding: 1.5rem .75rem; }
+ .rn-subpage .rn-content-panel { padding: 1.2rem; border-radius: 16px; }
+ .rn-subpage .rn-content-panel input[type="submit"], .rn-subpage .rn-content-panel input[type="button"], .rn-subpage .rn-content-panel .button { width: 100%; }
+}
