@@ -3149,3 +3149,117 @@ input, select, textarea {
     color:white;
     display: none;
 }
+
+
+/* =========================================================
+   Ruddernation Designs 2.0 — accessible light/dark themes
+   ========================================================= */
+:root {
+  color-scheme: light;
+  --rn-bg: #f4f6fb;
+  --rn-surface: #ffffff;
+  --rn-surface-alt: #e9eef7;
+  --rn-text: #20283a;
+  --rn-muted: #657087;
+  --rn-heading: #18243a;
+  --rn-border: #d9e0ec;
+  --rn-accent: #6257d9;
+  --rn-accent-hover: #4d43bd;
+  --rn-header: #171d31;
+  --rn-footer: #171d31;
+  --rn-shadow: 0 14px 40px rgba(27, 39, 68, .09);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --rn-bg: #101522;
+  --rn-surface: #191f2e;
+  --rn-surface-alt: #222a3b;
+  --rn-text: #e7ebf4;
+  --rn-muted: #a6b0c4;
+  --rn-heading: #f4f6fc;
+  --rn-border: #30394d;
+  --rn-accent: #a69cff;
+  --rn-accent-hover: #c0b9ff;
+  --rn-header: #0b1020;
+  --rn-footer: #0b1020;
+  --rn-shadow: 0 14px 40px rgba(0, 0, 0, .24);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--rn-bg);
+  color: var(--rn-text);
+  transition: background-color .2s ease, color .2s ease;
+}
+body, input, textarea, select, button { font-family: 'Source Sans Pro', system-ui, sans-serif; }
+h1, h2, h3, h5, h6 { color: var(--rn-heading); }
+h4, .timestamp { color: var(--rn-muted); }
+strong, b { color: var(--rn-heading); }
+a { color: var(--rn-accent); }
+a:hover { color: var(--rn-accent-hover); }
+#header { background-color: var(--rn-header); }
+#header .inner { position: relative; }
+#header h1 { letter-spacing: -.035em; }
+#header p { color: rgba(255,255,255,.82); }
+#nav > ul > li.active { border-color: var(--rn-accent); }
+#nav > ul > li > a, #nav > ul > li > span { color: var(--rn-text); }
+#nav > ul { background: var(--rn-surface); border-color: var(--rn-border); }
+.dropotron { background: var(--rn-surface); box-shadow: var(--rn-shadow); }
+.dropotron li { color: var(--rn-text); border-color: var(--rn-border); }
+.wrapper, #main, #content, #sidebar { color: var(--rn-text); }
+.wrapper { background: var(--rn-bg); }
+#banner { background: var(--rn-surface-alt); color: var(--rn-text); }
+#banner h2, #banner h3, #banner p { color: var(--rn-heading); }
+#footer { background: var(--rn-footer); }
+#footer .copyright, #footer .copyright a { color: var(--rn-muted); }
+.carousel { background: var(--rn-surface-alt); }
+.carousel article {
+  background: var(--rn-surface);
+  color: var(--rn-text);
+  border: 1px solid var(--rn-border);
+  border-radius: 14px;
+  box-shadow: var(--rn-shadow);
+  overflow: hidden;
+}
+.carousel article p { color: var(--rn-text); }
+input, textarea, select {
+  background: var(--rn-surface);
+  color: var(--rn-text);
+  border: 1px solid var(--rn-border);
+  border-radius: 8px;
+}
+button, input[type="button"], input[type="submit"], input[type="reset"], .button {
+  border-radius: 999px;
+}
+#navPanel { background: var(--rn-header); }
+#navPanel .link { color: #e7ebf4; }
+.theme-toggle {
+  position: fixed;
+  z-index: 10010;
+  top: 18px;
+  right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .55rem 1rem;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 999px;
+  background: rgba(23,29,49,.88);
+  color: #fff;
+  font: 600 .9rem/1.2 'Source Sans Pro', system-ui, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0,0,0,.16);
+  backdrop-filter: blur(12px);
+  transition: transform .2s ease, background-color .2s ease;
+}
+.theme-toggle:hover { transform: translateY(-2px); background: var(--rn-accent); color: #fff; }
+.theme-toggle:focus-visible { outline: 3px solid var(--rn-accent); outline-offset: 3px; }
+.theme-toggle span:first-child { font-size: 1.15rem; }
+@media (max-width: 736px) {
+  .theme-toggle { top: 54px; right: 12px; min-height: 40px; padding: .45rem .8rem; }
+  .theme-toggle-label { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
