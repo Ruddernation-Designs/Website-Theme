@@ -38,7 +38,7 @@
 </header>
 <!-- Navigation -->
 
-						<nav id="nav">
+						<nav id="nav" aria-label="Main navigation">
 							<ul>
 								<li>
 									<a href="#">Canvas Effects</a>
@@ -462,6 +462,16 @@ $( "body"  ).css( {"background-color" : color } );})});
 </main>
 <!-- Footer -->
 				<div id="footer">
+					<div class="rn-footer-intro">
+						<a class="rn-footer-brand" href="/" aria-label="Ruddernation Designs home">R<span>N</span>D<span>.</span></a>
+						<p>Independent web projects, useful tools and experiments — built with curiosity and shared openly.</p>
+						<nav class="rn-footer-nav" aria-label="Footer navigation">
+							<a href="#software">Software projects</a>
+							<a href="#canvas">Canvas experiments</a>
+							<a href="#converter">Handy tools</a>
+							<a href="/repositories">Repositories</a>
+						</nav>
+					</div>
 					<div class="container">
 						<div class="row">
 
@@ -623,6 +633,7 @@ $( "body"  ).css( {"background-color" : color } );})});
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/navigation.js"></script>
 			<script src="assets/js/hex2rgb.js"></script>
 			<script src="assets/js/pwdgn.js"></script>
 			<script src="assets/js/dsai.js"></script>
