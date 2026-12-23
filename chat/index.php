@@ -15,16 +15,17 @@
 		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
 	  <script src="../assets/js/theme.js"></script>
 	</head>
-	<body class="homepage is-preload"  oncontextmenu="return false">
+	<body class="homepage is-preload rn-subpage"  oncontextmenu="return false">
 		<div id="page-wrapper">
+<a class="rn-skip-link" href="#main-content">Skip to content</a>
 
 <!-- Header -->
-				<div id="header">
+				<div id="header" class="rn-subpage-header">
 
 <!-- Inner -->
-						<div class="inner">
+						<div class="inner rn-subpage-inner">
 							<header>
-								<h1><a href="/" id="logo">Tinychat Video Chat</a></h1>
+								<h1><a href="/" id="logo">Ruddernation Designs</a></h1>
 								<hr />
 								<p>Come and join this HTML5 video chat and make some new friends.</p>
 							</header>
@@ -35,7 +36,7 @@
 						</div>
 
 <!-- Nav -->
-						<nav id="nav">
+						<nav id="nav" aria-label="Main navigation">
 							<ul>
 								<li><a href="#">Main</a>
 										<ul>
@@ -68,9 +69,9 @@
 					</header>
 				</section>
 			<!-- Main -->
-				<div class="wrapper style2">
+				<main id="main-content" class="wrapper style2 rn-subpage-main">
 					<br>
-					<article id="canvas" class="container special">
+					<article id="canvas" class="container special rn-content-panel">
 						<header>
 							<p>
 								<form method="post" class="form">
@@ -124,8 +125,16 @@ return $Hash;
 					Open developer tools on your browser, then locate your cookie editor, search for tinychat.com and locate a cookie named "remember_random-number", then change the value for "Same Site" to "none" and remove the tick for "HttpOnly" and add a tick in "Secure", Check here for <a href="https://wordpress.org/plugins/tc-video-chat/#screenshots" title="Screenshots from my WordPress plugin" target="_blank">screenshots.</a><br>
 					Once complete, open the <a href="https://www.ruddernation.com/chat" title="Tinychat Video Chat">chat</a> page and refresh, you should now be logged in with your account showing.</p>
 							</article >
+</main>
 <!-- Footer -->
 				<div id="footer">
+<div class="rn-footer-intro">
+  <a class="rn-footer-brand" href="/" aria-label="Ruddernation Designs home">R<span>N</span>D<span>.</span></a>
+  <p>Independent web projects, useful tools and experiments — built with curiosity and shared openly.</p>
+  <nav class="rn-footer-nav" aria-label="Footer navigation">
+    <a href="/">Home</a><a href="/#software">Software projects</a><a href="/#canvas">Canvas experiments</a><a href="/repositories">Repositories</a>
+  </nav>
+</div>
 				<!-- Contact -->
 	<section class="contact">
 			<h3>I'm Social</h3>
@@ -166,5 +175,6 @@ return $Hash;
 			<script src="../assets/js/breakpoints.min.js"></script>
 			<script src="../assets/js/util.js"></script>
 			<script src="../assets/js/main.js"></script>
+			<script src="../assets/js/navigation.js"></script>
 	</body>
 </html>
