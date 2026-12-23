@@ -19,23 +19,25 @@
 	</head>
 	<body class="homepage is-preload"  oncontextmenu="return false">
 		<div id="page-wrapper">
-<!-- Header -->
-				<div id="header">
-<!-- Inner -->
-						<div class="inner">
-							<header>
-								<h1><a href="/" id="logo">Ruddernation Designs</a></h1>
-								<hr />
-								<p>Play time is never over!</p>
-							</header>
-							<footer>
-								<a href="#banner" class="button circled scrolly">Touch!</a>
-								 <br>
-							</footer>
-						</div>
-                    
-            </div>
-<!-- Nav -->
+<!-- Website Theme 2.0 hero -->
+<a class="rn-skip-link" href="#main-content">Skip to content</a>
+<header id="header" class="rn-hero">
+  <div class="rn-hero-inner">
+    <a class="rn-brand" href="/" aria-label="Ruddernation Designs home">R<span>N</span>D<span class="rn-brand-dot">.</span></a>
+    <p class="rn-eyebrow">INDEPENDENT WEB PROJECTS & EXPERIMENTS</p>
+    <h1>Curiosity, code<br><span>and a little chaos.</span></h1>
+    <p class="rn-hero-copy">A collection of tools, open-source projects and interactive experiments built for the joy of making things work.</p>
+    <div class="rn-hero-actions">
+      <a class="rn-button rn-button-primary" href="#software">Explore projects <span aria-hidden="true">↘</span></a>
+      <a class="rn-button rn-button-ghost" href="https://github.com/Ruddernation-Designs" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="rn-hero-note"><span class="rn-status-dot"></span> Built with curiosity. Shared with everyone.</div>
+  </div>
+  <div class="rn-hero-orb rn-hero-orb-one" aria-hidden="true"></div>
+  <div class="rn-hero-orb rn-hero-orb-two" aria-hidden="true"></div>
+</header>
+<!-- Navigation -->
+
 						<nav id="nav">
 							<ul>
 								<li>
@@ -117,47 +119,38 @@
 							</ul>
 						</nav>
 				</div>
-<!-- Banner -->
-				<section id="banner">
-					<header>
-						<h2>Here is a selection of some of my software</h2>
-						<p>All my software can be found on my <a href="https://github.com/Ruddernation-Designs" target="_blank" title="Ruddernation-Designs (Rudder)">Github page</a>. 
-						<br>Info: Most links on the website are now served by <a href="https://bitly.com" target="_blank" title="Make your links shorter with this.">Bitly</a>.
-						<br>I've now added a guide to change your background colours.<br>
-							I've also added a <a href="/#hex2rgb">hex to RGB converter</a>.<br>
-							Simply click on the image for the software and it'll take you to my GitHub page where the code is hosted.
-						<br>Oh, Just scroll to the right when you're on the software or canvas effects.
-						Remember to check out my text to ASCII/Biary/Hex <a href="/#converter" >Converter</a><br>
-							I've now added a password generator, try it below.<br>
-						</p>
-						<!-- Password Generater Start -->
-	<div class="wrapper style1">
-			<section id="converter" class="container special">
-					<header>
-						<h2>Random Password Generator</h2>
-							<h4>It generates password up to 50 characters long, Using the characters below<br>
-				0123456789abcdefghijklmnopqrstuvwxyz!@#$%^&amp;*([]){}~:;<>?/\|\"ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
-				If you'd like more characters or another language(s) added then please <a href="mailto:contact@ruddernation.com">contact</a> me.</h4>
-					</header>
-							<br>
-							<p>
-							<form name="password">
-        <input type="text" class="bar" name="password" placeholder="Create password" id="password" readonly>
-								
-        <br>
-          						<input type="button" class="button"onclick="genPassword()" value="Generate" />	
-								<input type="button" class="button" onclick="copyPassword()" value="Copy" />
-        </p>
-							</form>
-					
-						<br>
-				</div>
-	</div>
-<!-- Password Generater End -->
-					</header>
-				</section>
+<!-- Intro and quick tool -->
+<main id="main-content">
+  <section id="banner" class="rn-intro">
+    <div class="rn-section-heading">
+      <p class="rn-eyebrow">THE PLAYGROUND</p>
+      <h2>Useful things. Curious ideas.<br><span>Made to be explored.</span></h2>
+      <p>Browse the software, try a few browser-based experiments, or grab a quick utility. The code and projects live on GitHub.</p>
+    </div>
+    <div class="rn-quick-links">
+      <a href="#software"><span>01</span> Software projects <b aria-hidden="true">↘</b></a>
+      <a href="#canvas"><span>02</span> Canvas experiments <b aria-hidden="true">↘</b></a>
+      <a href="#converter"><span>03</span> Handy tools <b aria-hidden="true">↘</b></a>
+    </div>
+  </section>
+  <section id="password-generator" class="rn-tool-panel">
+    <div class="rn-tool-copy">
+      <p class="rn-eyebrow">QUICK TOOL / 01</p>
+      <h2>Random password generator</h2>
+      <p>Create a random password up to 50 characters long. Generate one, then copy it when you're happy.</p>
+    </div>
+    <form name="password" class="rn-password-form">
+      <label class="rn-visually-hidden" for="password">Generated password</label>
+      <input type="text" class="bar" name="password" placeholder="Your new password appears here" id="password" readonly>
+      <div class="rn-tool-actions">
+        <input type="button" class="button" onclick="genPassword()" value="Generate password">
+        <input type="button" class="button rn-copy-button" onclick="copyPassword()" value="Copy password">
+      </div>
+      <p class="rn-tool-hint">Uses letters, numbers and symbols. <a href="mailto:contact@ruddernation.com">Suggest another character set</a>.</p>
+    </form>
+  </section>
 <!-- Software Carousel -->
-				<section class="carousel">
+				<section id="software" class="carousel">
 					<div class="reel">
 
 						<article>
@@ -465,6 +458,7 @@ $( "body"  ).css( {"background-color" : color } );})});
 
 						</header>
 					</article>
+</main>
 <!-- Footer -->
 				<div id="footer">
 					<div class="container">
