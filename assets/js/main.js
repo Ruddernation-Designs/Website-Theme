@@ -70,7 +70,7 @@
 				});
 
 	// Carousels.
-		$('.carousel').each(function() {
+		$('.carousel:not(.rn-grid)').each(function() {
 
 			var	$t = $(this),
 				$forward = $('<span class="forward"></span>'),
