@@ -3460,3 +3460,148 @@ button, input[type="button"], input[type="submit"], input[type="reset"], .button
 @media (prefers-reduced-motion: reduce) {
   .rn-card-actions a span { transition: none; }
 }
+
+
+/* Navigation and footer refinement — Website Theme 2.0 */
+#nav { border-bottom: 1px solid var(--rn-border); }
+#nav > ul > li > a:focus-visible,
+#nav .dropotron a:focus-visible,
+.rn-footer-nav a:focus-visible,
+#navButton .toggle:focus-visible {
+  outline: 3px solid var(--rn-accent);
+  outline-offset: 3px;
+}
+#nav .dropotron {
+  min-width: 13rem;
+  padding: .45rem;
+  border: 1px solid var(--rn-border);
+  border-radius: 14px;
+}
+#nav .dropotron li { border: 0; border-radius: 9px; }
+#nav .dropotron li a {
+  padding: .65rem .8rem;
+  border-radius: 9px;
+  color: var(--rn-text);
+}
+#nav .dropotron li a:hover { background: var(--rn-surface-alt); color: var(--rn-accent); }
+
+#footer {
+  margin-top: 4rem;
+  padding-top: 4.5rem;
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(116,103,232,.16), transparent 38%),
+    var(--rn-footer);
+}
+.rn-footer-intro {
+  width: min(1120px, calc(100% - 3rem));
+  margin: 0 auto 3.25rem;
+  padding: 0 0 2.5rem;
+  border-bottom: 1px solid rgba(160,170,195,.2);
+  text-align: left;
+}
+.rn-footer-brand {
+  display: inline-block;
+  margin-bottom: .8rem;
+  color: #fff !important;
+  font: 850 1.65rem/1 system-ui, sans-serif;
+  letter-spacing: -.08em;
+  text-decoration: none;
+}
+.rn-footer-brand span:first-child { color: #aaa0ff; }
+.rn-footer-brand span:last-child { color: #8f83ff; }
+.rn-footer-intro > p {
+  max-width: 550px;
+  margin: 0 0 1.35rem;
+  color: rgba(235,239,250,.7) !important;
+}
+.rn-footer-nav { display: flex; flex-wrap: wrap; gap: .55rem; }
+.rn-footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: .45rem .85rem;
+  border: 1px solid rgba(190,198,220,.22);
+  border-radius: 999px;
+  color: rgba(245,247,255,.88) !important;
+  font-size: .88rem;
+  text-decoration: none;
+  transition: background .2s ease, border-color .2s ease;
+}
+.rn-footer-nav a:hover {
+  border-color: rgba(170,160,255,.7);
+  background: rgba(170,160,255,.12);
+}
+#footer .copyright { line-height: 2; }
+#footer .copyright a:hover { color: #fff !important; }
+
+@media (max-width: 736px) {
+  #nav { display: none; }
+  #navButton .toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    min-width: 112px;
+    height: 42px;
+    left: 12px;
+    top: 10px;
+    padding: 0 .95rem;
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 999px;
+    background: rgba(23,29,49,.92);
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(0,0,0,.18);
+    backdrop-filter: blur(12px);
+    font: 700 .85rem/1 system-ui, sans-serif;
+    text-decoration: none;
+  }
+  #navButton .toggle:before {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 .5rem 0 0;
+    background: transparent;
+    border-radius: 0;
+    color: #fff;
+    font-size: 1rem;
+    content: '\f0c9';
+  }
+  #navPanel {
+    height: min(76vh, 620px);
+    padding: 1.2rem 1rem 1.5rem;
+    background: var(--rn-header);
+    border-bottom: 1px solid var(--rn-border);
+    box-shadow: 0 18px 40px rgba(0,0,0,.25);
+  }
+  #navPanel:before { display: none; }
+  #navPanel nav { position: relative; z-index: 1; }
+  #navPanel .link {
+    padding: .7rem .85rem;
+    border-top: 1px solid rgba(180,190,215,.13);
+    border-radius: 8px;
+    color: #e7ebf4;
+    font-size: .96rem;
+  }
+  #navPanel .link.depth-0 {
+    margin-top: .2rem;
+    color: #fff;
+    font-weight: 750;
+  }
+  #navPanel .link:focus-visible,
+  #navPanel .link:hover {
+    outline: none;
+    background: rgba(170,160,255,.12);
+    color: #fff;
+  }
+  body.navPanel-visible #navButton .toggle {
+    background: var(--rn-accent);
+    color: #fff;
+  }
+  .rn-footer-intro { width: calc(100% - 2rem); margin-bottom: 2.2rem; padding-bottom: 1.8rem; }
+  .rn-footer-nav { gap: .45rem; }
+  .rn-footer-nav a { min-height: 42px; }
+  #footer { padding-top: 3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rn-footer-nav a { transition: none; }
+}
