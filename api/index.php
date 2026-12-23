@@ -12,6 +12,7 @@
 		<link rel="shortcut icon" href="assets/images/ico/favicon.ico">
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	  <script src="assets/js/theme.js"></script>
 	</head>
 	<body class="homepage is-preload"  oncontextmenu="return false">
 		<div id="page-wrapper">
